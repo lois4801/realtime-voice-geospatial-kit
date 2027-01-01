@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Realtime Voice &amp; Geospatial Routing Kit">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0C1924"/><stop offset="100%" stop-color="#183044"/></linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FB7185"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
+    <radialGradient id="orbGlow" cx="78%" cy="42%" r="48%"><stop offset="0%" stop-color="#FB7185" stop-opacity="0.22"/><stop offset="60%" stop-color="#38BDF8" stop-opacity="0.06"/><stop offset="100%" stop-color="#0C1924" stop-opacity="0"/></radialGradient>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#microGrid)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#orbGlow)"/>
+  <rect x="0" y="0" width="1200" height="5" fill="url(#accentBar)"/>
+  <rect x="56" y="48" width="356" height="28" rx="14" fill="#FB7185" fill-opacity="0.16" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="72" cy="62" r="4" fill="#FB7185"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="84" y="66" fill="#FB7185" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">REALTIME AI · VOICE &amp; GEOSPATIAL ROUTING</text>
+  <text x="56" y="132" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="35" font-weight="800" letter-spacing="-0.6">Realtime Voice &amp; Geospatial Routing Kit</text>
+  <text x="56" y="162" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">realtime-voice-geospatial-kit  ·  Pacific Dusk &amp; Coral Horizon</text>
+  <text x="56" y="206" fill="#94B3C8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5">Haversine nearest-branch routing with capability &amp; open-hours</text>
+  <text x="56" y="232" fill="#94B3C8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5">filtering, bilingual EN/FR intent disambiguation, and bounded pinned session memory.</text>
+  <rect x="56" y="274" width="166" height="32" rx="8" fill="#122434" stroke="#FB7185" stroke-opacity="0.42" stroke-width="1.1"/><text x="139.0" y="295" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Haversine Routing</text>
+  <rect x="234" y="274" width="166" height="32" rx="8" fill="#122434" stroke="#FB7185" stroke-opacity="0.42" stroke-width="1.1"/><text x="317.0" y="295" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Bilingual EN / FR</text>
+  <rect x="412" y="274" width="198" height="32" rx="8" fill="#122434" stroke="#FB7185" stroke-opacity="0.42" stroke-width="1.1"/><text x="511.0" y="295" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">Pinned Session Memory</text>
+  <g transform="translate(815, 55)">
+    <rect x="0" y="0" width="330" height="245" rx="18" fill="#122434" fill-opacity="0.9" stroke="#FB7185" stroke-opacity="0.38" stroke-width="1.2"/>
+    <line x1="78" y1="78" x2="165" y2="122" stroke="#FB7185" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.8s" repeatCount="indefinite"/></line>
+    <line x1="252" y1="78" x2="165" y2="122" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.8s" repeatCount="indefinite"/></line>
+    <line x1="165" y1="122" x2="95" y2="190" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="0" to="24" dur="2.1s" repeatCount="indefinite"/></line>
+    <line x1="165" y1="122" x2="235" y2="190" stroke="#FB7185" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="0" to="24" dur="2.1s" repeatCount="indefinite"/></line>
+    <circle cx="165" cy="122" r="28" fill="#FB7185" fill-opacity="0.16" stroke="#FB7185" stroke-width="2"><animate attributeName="r" values="25;30;25" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="165" cy="122" r="10" fill="#FB7185"/>
+    <circle cx="78" cy="78" r="15" fill="#122434" stroke="#FB7185" stroke-width="2"/>
+    <circle cx="252" cy="78" r="15" fill="#122434" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="95" cy="190" r="15" fill="#122434" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="235" cy="190" r="15" fill="#122434" stroke="#FB7185" stroke-width="2"/>
+    <text x="165" y="34" text-anchor="middle" fill="#94B3C8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">PROTOCOL TOPOLOGY</text>
+  </g>
+</svg>
